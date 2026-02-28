@@ -1,0 +1,28 @@
+Alice Johnson
+Email: alice.johnson@email.com | Phone: (555) 101-2020 | LinkedIn: linkedin.com/in/alicejohnson
+
+SUMMARY
+Senior Software Engineer with 7 years of experience building scalable web applications.
+Strong background in Python, Django, and AWS cloud infrastructure.
+
+SKILLS
+Languages: Python, JavaScript, TypeScript, SQL
+Frameworks: Django, React, FastAPI, Node.js
+Cloud/DevOps: AWS (EC2, S3, Lambda), Docker, Kubernetes, CI/CD
+Databases: PostgreSQL, Redis, MongoDB
+
+EXPERIENCE
+Senior Software Engineer — TechCorp Inc. (2020–Present)
+- Led backend development for a microservices platform handling 1M+ daily requests
+- Reduced deployment time by 60% by implementing CI/CD with GitHub Actions
+- Mentored 4 junior engineers on Python best practices
+
+Software Engineer — StartupXYZ (2017–2020)
+- Built RESTful APIs using Django REST Framework
+- Migrated legacy monolith to AWS microservices architecture
+
+EDUCATION
+B.Sc. Computer Science — University of California, Berkeley (2017)
+
+CERTIFICATIONS
+AWS Certified Solutions Architect – Associate
